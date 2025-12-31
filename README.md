@@ -33,7 +33,7 @@ GenerativeAI-main/
 
 ---
 
-## 🧠 Topics Covered (Detailed)
+## 🧠 Topics Covered
 
 The notes cover the **full Generative AI lifecycle**, from foundational theory to applied system concepts.
 
@@ -64,8 +64,7 @@ The notes cover the **full Generative AI lifecycle**, from foundational theory t
 - Encoder vs Decoder architectures
 - Why transformers replaced RNNs and LSTMs for NLP
 
-**Interview relevance:**  
-“Explain how self-attention works and why it scales better than RNNs.”
+“Explained how self-attention works and why it scales better than RNNs.”
 
 ---
 
@@ -80,13 +79,10 @@ The notes cover the **full Generative AI lifecycle**, from foundational theory t
 
 ## 5️⃣ Prompt Engineering
 
-- Zero-shot, one-shot, few-shot prompting
 - Prompt structure and instruction tuning
 - System prompts vs user prompts
 - Prompt failure modes
 
-**Interview relevance:**  
-“How do you improve LLM outputs without retraining?”
 
 ---
 
@@ -140,7 +136,7 @@ They demonstrate **conceptual depth**, which is critical for:
 
 ---
 
-## 🧾 Resume Bullet Points (Concept-Focused)
+## 🧾Points
 
 - Studied and documented **Generative AI and Large Language Model (LLM) architectures**, including transformers, self-attention, and decoder-only models.  
 - Developed a strong conceptual understanding of **prompt engineering, in-context learning, and hallucination mitigation strategies**.  
@@ -149,7 +145,7 @@ They demonstrate **conceptual depth**, which is critical for:
 
 ---
 
-## 🧠 Interview Talking Points
+## 🧠 Talking Points
 
 - “I understand not just how to use LLMs, but **why they behave the way they do**.”
 - “I can explain hallucinations, context windows, and prompt sensitivity at an architectural level.”
